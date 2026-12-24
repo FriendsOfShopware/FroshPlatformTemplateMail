@@ -61,6 +61,14 @@ custom/plugins/FroshPlatformTemplateMail/src/Resources/views/email/global/order_
 * You can also nest templates. E.g.:
   * `custom/plugins/MyTheme/src/Resources/views/email/[ID]/[en-GB]/order_transaction.state.paid/html.twig` (Saleschannel ID)/(Language Locale)
 
+### Which themes and plugins are searched
+
+1. The theme assigned to the sales channel
+2. The themes it inherits from
+3. Plugins, apps and bundles that are not a theme
+
+Files of any other theme are ignored. If the sales channel has no theme, all of them are searched.
+
 ## MJML Support
 
 The plugin supports [MJML](https://mjml.io/). In the standard configuration mail templates in MJML format are processed via the service https://mjml.shyim.de.
